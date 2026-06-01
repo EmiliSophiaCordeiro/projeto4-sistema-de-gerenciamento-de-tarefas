@@ -1,0 +1,157 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#f4f6f9;
+padding:20px;
+}
+
+.container{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+header{
+background:#1565d8;
+color:white;
+padding:30px;
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+header i{
+font-size:45px;
+}
+
+header h1{
+font-size:48px;
+}
+
+.nova-tarefa{
+padding:40px;
+}
+
+.nova-tarefa h2{
+margin-bottom:20px;
+}
+
+.input-group{
+display:flex;
+gap:15px;
+}
+
+.input-group input{
+flex:1;
+padding:18px;
+font-size:18px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.input-group button{
+width:200px;
+border:none;
+border-radius:8px;
+background:#1565d8;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+.input-group button:hover{
+background:#0e4fb0;
+}
+
+.lista{
+padding:40px;
+}
+
+.topo-lista{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.stats{
+display:flex;
+gap:20px;
+font-size:22px;
+}
+
+#listaTarefas{
+list-style:none;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px;
+border:1px solid #ddd;
+}
+
+.info{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.info input{
+width:25px;
+height:25px;
+}
+
+.info span{
+font-size:20px;
+}
+
+.concluida{
+text-decoration:line-through;
+color:#999;
+}
+
+.acoes{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+.status{
+padding:8px 15px;
+border-radius:8px;
+font-weight:bold;
+}
+
+.pendente{
+background:#fff3cd;
+color:#c47a00;
+}
+
+.finalizada{
+background:#d4edda;
+color:#28a745;
+}
+
+.excluir{
+background:white;
+border:1px solid red;
+color:red;
+padding:10px 14px;
+cursor:pointer;
+border-radius:8px;
+}
+
+footer{
+text-align:center;
+padding:50px;
+font-size:24px;
+color:#555;
+}
