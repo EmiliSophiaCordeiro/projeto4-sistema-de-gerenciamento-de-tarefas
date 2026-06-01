@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerenciador de Tarefas</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<i class="fa-regular fa-clipboard"></i>
+<h1>Gerenciador de Tarefas</h1>
+</header>
+
+<section class="nova-tarefa">
+
+<h2>Nova Tarefa</h2>
+
+<div class="input-group">
+
+<input
+id="tarefaInput"
+type="text"
+placeholder="Digite uma tarefa..."
+>
+
+<button onclick="adicionar()">
+Adicionar
+</button>
+
+</div>
+
+</section>
+
+<section class="lista">
+
+<div class="topo-lista">
+
+<h2>Suas Tarefas</h2>
+
+<div class="stats">
+
+<span>Total:
+<b id="total">0</b></span>
+
+<span>Pendentes:
+<b id="pendentes">0</b></span>
+
+<span>Concluídas:
+<b id="concluidas">0</b></span>
+
+</div>
+
+</div>
+
+<ul id="listaTarefas"></ul>
+
+</section>
+
+<footer>
+Desenvolvido com ❤️
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
